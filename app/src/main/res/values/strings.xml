@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Little Genius</string>
+    <string name="home_greeting">Hi Little Genius!</string>
+    <string name="home_subtitle">Let\'s play and learn together</string>
+    <string name="parent_zone_title">Parent Settings</string>
+    <string name="parent_gate_title">Grown-Ups Only</string>
+    <string name="parent_gate_subtitle">Solve this quick sum to open Parent Settings</string>
+    <string name="hindi_voice_missing_title">Hindi Voice Data Needed</string>
+    <string name="hindi_voice_missing_message">Hindi voice (hi-IN) is not installed on this device yet. Please install Hindi voice data in Android Text-to-Speech settings so your child can hear authentic Hindi pronunciation.</string>
+    <string name="open_tts_settings">Open Android TTS Settings</string>
+    <string name="speaker_button_desc">Speak aloud</string>
+    <string name="replay_button_desc">Replay voice</string>
+    <string name="pause_button_desc">Pause voice</string>
+    <string name="play_button_desc">Play voice</string>
+    <string name="mute_button_desc">Mute audio</string>
+    <string name="unmute_button_desc">Unmute audio</string>
+    <string name="back_button_desc">Go back</string>
+    <string name="previous_button_desc">Previous item</string>
+    <string name="next_button_desc">Next item</string>
+    <string name="mascot_desc">Little Genius owl teacher mascot</string>
+    <string name="hero_banner_desc">Colorful storybook sky and hills</string>
+    <string name="trophy_desc">Golden star reward trophy</string>
+</resources>

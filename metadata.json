@@ -1,0 +1,6 @@
+{
+  "name": "Little Genius",
+  "description": "Interactive Android kids learning app for ages 2-8 teaching English alphabets, Hindi Varnamala, counting 1-100, multiplication tables, general knowledge, games, and letter tracing with real voice pronunciation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
